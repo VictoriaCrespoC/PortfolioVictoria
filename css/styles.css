@@ -203,7 +203,10 @@ h1{
   color: var(--color-primary);
 }
 .hero1{
-  max-width: 100%;
+  width: 100%;
+  max-width: 800px;
+  display: block; /*permite centrar la imagen con márgenes automáticos*/
+  margin-inline: auto;
   height: auto;
   border-radius: 5%;
   box-shadow: var(--box-shadow);
