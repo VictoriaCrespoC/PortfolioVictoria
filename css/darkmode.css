@@ -202,7 +202,7 @@ body.darkmode .skill-tag{
 /*DARKMODE DE CHEATSHEETS*/
 /* SUBMENÚ CHEATSHEETS */
 
-body.darkmode #html-header, #css-header, #js-header {
+body.darkmode #html-header, body.darkmode #css-header, body.darkmode #js-header {
     background-color: var(--color-accent);
     color: var(--dark-background);
     box-sizing: border-box;
