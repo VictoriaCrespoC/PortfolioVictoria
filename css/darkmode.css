@@ -308,3 +308,10 @@ body.darkmode #weather-form button {
     background-color: var(--dark-accent);
     border: 2px solid var(--dark-accent);
 }
+
+/*Proyectos Bootcamp*/
+body.darkmode .moduloProject, body.darkmode #tallerBootcamp {
+  background-color: var(--dark-background);
+  border: 1px solid var(--dark-accent);
+  border-left: 5px solid var(--dark-accent); 
+}
