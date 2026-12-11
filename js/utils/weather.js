@@ -33,6 +33,9 @@ function currentWeather(data) {
     const wind = data.current.wind_kph;
 
     const weatherLocation = document.getElementById("weather-location");
+    if (!weatherLocation) {
+        return;
+    }
 
     weatherLocation.innerHTML = `
         <article class="tarjeta-weather">
@@ -58,6 +61,10 @@ function currentWeather(data) {
 function hourlyForecast(data) {
     const hourly = data.forecast.forecastday[0].hour;
     const weatherHourly = document.getElementById("weather-hourly");
+
+    if (!weatherHourly) {
+        return;
+    }
 
     weatherHourly.innerHTML = hourly.map((hour) => `
         <div class="weather-hour">
