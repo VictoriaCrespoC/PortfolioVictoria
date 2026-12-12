@@ -557,11 +557,14 @@ input.Enviar{
 /*pagína thanks*/
 .thanksCard {
     max-height: 400px;
+    width: auto;
+
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
+    text-align: center;
     padding: 20px;
 }
 .thanksCard {
