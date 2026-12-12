@@ -556,9 +556,10 @@ input.Enviar{
 
 /*pagína thanks*/
 .thanksCard {
-    min-height: 100vh;
+    max-height: 400px;
     display: flex;
     flex-direction: column;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     padding: 20px;
