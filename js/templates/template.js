@@ -64,7 +64,7 @@ export const footer = `
         </ul>
       </article>
       
-      <p class="text-footer">&copy; 2026 Victoria Crespo Cruz - Embryologist & Full Stack Developer</p>
+      <p class="text-footer">&copy; ${new Date().getFullYear()} Victoria Crespo Cruz - Embryologist & Full Stack Developer</p>
     </footer>`;
 
 export const html = `
