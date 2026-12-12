@@ -558,9 +558,21 @@ input.Enviar{
 .thanksCard {
     min-height: 100vh;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: 20px;
+}
+.thanksCard {
+  background-color: var(--color-primary);
+  color: var(--color-border);
+  font-size: var(--font-size-subtitle);
+  border-radius: 5%;
+  box-shadow: var(--box-shadow);
+}
+.thanksCard h1 {
+  font-size: var(--font-size-title);
+  color: var(--color-background);
 }
 
 /*projects Bootcamp*/
