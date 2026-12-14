@@ -234,32 +234,6 @@ section p{
   text-align: justify;
 }
 
-#tallerBootcamp {
-  background-color: var(--color-background);
-  border: 1px solid var(--color-accent);
-  border-left: 5px solid var(--color-accent);
-  border-radius: 10%;
-  padding: 30px;
-  margin-top: 10px;
-  max-width: 400px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-.tallerBtn {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-around;
-  gap: 20px;
-}
-.gitHubBtn, .demoBtn {
-  background-color: var(--color-accent);
-  color: var(--color-background);
-  font-weight: var(--font-weight-regular);
-  border: 2px solid var(--color-accent);
-  border-radius: 8%;
-  padding: 10px;
-}
 
 /*Añado animación a linkedin*/
 @keyframes linkedIn{
@@ -578,7 +552,48 @@ input.Enviar{
   color: var(--color-background);
 }
 
-/*projects Bootcamp*/
+/*Proyectos*/
+.bootcampBloomi {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+#tallerBootcamp, #appRepro {
+  background-color: var(--color-background);
+  border: 1px solid var(--color-accent);
+  border-left: 5px solid var(--color-accent);
+  border-radius: 10%;
+  padding: 30px;
+  margin-top: 10px;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.app {
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-bold);
+  color: gray;
+}
+
+.tallerBtn, .appBtn {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 20px;
+}
+.gitHubBtn, .demoBtn, .gitBtnRepro, .webReproBtn {
+  background-color: var(--color-accent);
+  color: var(--color-background);
+  font-weight: var(--font-weight-regular);
+  border: 2px solid var(--color-accent);
+  border-radius: 8%;
+  padding: 10px;
+}
+
+/*projects bootcamp*/
 .tarjetasProject {
   display: flex;
   flex-direction: row;
