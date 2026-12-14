@@ -310,7 +310,7 @@ body.darkmode #weather-form button {
 }
 
 /*Proyectos Bootcamp*/
-body.darkmode .moduloProject, body.darkmode #tallerBootcamp {
+body.darkmode .moduloProject, body.darkmode #tallerBootcamp, body.darkmode #appRepro {
   background-color: var(--dark-background);
   border: 1px solid var(--dark-accent);
   border-left: 5px solid var(--dark-accent); 
