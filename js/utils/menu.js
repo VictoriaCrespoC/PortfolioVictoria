@@ -20,7 +20,7 @@ export default function menuHamburguesa() {
   document.addEventListener ('click', (e) => {
       if(
           !menuburguer.contains(e.target) &&
-          !hamburguer.contains(e.target)
+          !menuBtn.contains(e.target)
       ) {
           menuburguer.classList.remove("abierto")
       }
